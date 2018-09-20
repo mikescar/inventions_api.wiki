@@ -30,7 +30,6 @@ docker-compose run web rails db:schema:load RAILS_ENV=test
 `docker-compose run --rm web bundle exec rspec`, OR `docker exec -it inventions_api_web_1 bundle exec rspec` will execute in the already-running container. Or `docker exec -it inventions_api_web_1 spring rspec` if you wanna go fast.
 
 ### Heroku Deployment
-## Heroku deployment
 Create a heroku app, and after initial deployment plug your APP_NAME into:
 
 ```
